@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      scroll-behavior: smooth;
+    }
+    .hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: linear-gradient(120deg, #0d0d0d, #1a1a1a);
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #aaa;
+}
+
+.hero img {
+  width: 250px;
+  border-radius: 50%;
+  border: 4px solid #00bcd4;
+}
+    header {
+      background: #111;
+      text-align: center;
+      padding: 40px;
+      border-bottom: 1px solid #222;
+      animation: fadeDown 1s ease-in-out;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: #1a1a1a;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.05);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #00bcd4;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #00bcd4;
+      border: none;
+      color: black;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    button:hover {
+      background: #00e5ff;
+      transform: scale(1.05);
+    }
+
+    #moreInfo {
+      display: none;
+      margin-top: 15px;
+      line-height: 1.6;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .box {
+      margin-top: 10px;
+      padding: 15px;
+      background: #262626;
+      border-left: 4px solid #00bcd4;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0,188,212,0.4);
+    }
+
+    .qualification-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .qualification-box {
+      flex: 1 1 150px;
+      text-align: center;
+    }
+    .MyCertificates-box{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .MyCertificates-grid-item{
+      flex: 3 2 150px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      border-top: 1px solid #222;
+      animation: fadeUp 1s ease-in-out;
+    }
+
+    a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Aniruddh Jirange</h1>
+    <p>B.Tech Student | Building Real-World Web Applications</p>
+    <p>I focus on learning by building practical projects and solving real-world problems using code.</p>
+  </div>
+
+  <img src="professional.jpeg" alt="Profile Photo">
+</div>
+
+<section>
+  <h2>Basic Information</h2>
+  <div class="box">
+    <p> I am currently a first-year B.Tech student, focused on building a strong foundation in technology and software development. As a student, my primary role is to learn, explore, and apply technical concepts through practical projects and continuous skill development.
+
+I am someone who is disciplined, curious, and consistently working on self-improvement. I believe in learning by doing, which is why I actively engage in projects related to programming, data analysis, and web development. I am particularly interested in problem-solving and enjoy breaking down complex challenges into simple, workable solutions.
+
+My strengths include adaptability, quick learning, and a strong willingness to improve both technically and personally. Along with my technical skills, I am also focused on improving my communication and teamwork abilities to perform effectively in professional environments.
+
+I am best at staying consistent with my goals, learning new concepts quickly, and applying them in practical scenarios. My aim is to grow into a skilled and reliable professional who can contribute meaningfully to real-world projects.</p>
+  </div>
+
+  <button onclick="toggleInfo()">Know More</button>
+
+  <div id="moreInfo">
+    <div class="box">
+      <p>Hobbies
+
+Outside of academics, I actively engage in football, which has helped me develop teamwork, discipline, and strategic thinking. I am also passionate about bodybuilding, as it reflects my commitment to consistency, self-improvement, and maintaining a healthy lifestyle. Additionally, I enjoy sketching, which allows me to express creativity and enhances my attention to detail and visual thinking. These activities help me stay balanced, focused, and motivated in both personal and professional growth. </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Qualifications</h2>
+  <div class="qualification-container">
+    <div class="box qualification-box"><p><strong>10th</strong><br>85%</p></div>
+    <div class="box qualification-box"><p><strong>12th</strong><br>73%</p></div>
+    <div class="box qualification-box"><p><strong>CET</strong><br>93%</p></div>
+    <div class="box qualification-box"><p><strong>JEE</strong><br>75%</p></div>
+    <div class="box qualification-box"><p><strong>1st Sem CGPA</strong><br>8.05</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Profile</h2>
+  <div class="box">
+    <p> I am currently building a solid foundation in core technical skills, including Python programming, web development (HTML/CSS), and data analysis tools.
+
+I enjoy working on practical projects that allow me to apply theoretical concepts to real-world problems. My recent work includes developing presentations and concepts related to battery life estimation, exploring datasets for data visualization using tools like Tableau, and designing a professional portfolio website.
+
+Alongside my technical growth, I am actively improving my communication and interpersonal skills to become more confident in interviews and collaborative environments. I am a quick learner, adaptable, and always eager to explore new technologies and innovative ideas.
+
+My goal is to grow as a skilled software professional and contribute to meaningful projects that create real impact.</p>
+    
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="box">
+    <p><strong>Expense Tracker:</strong> Helps students monitor spending.</p>
+    <button onclick="openProject()">Open Expense Tracker</button>
+
+    <p><strong>OPD Slot Booking:</strong> Real-time appointment system.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="Skills">
+    <div class="box Skills-box">
+       <h2><i class="fa-brands fa-python"></i> Python</h2>
+       <p>Python is a powerful, high-level programming language that emphasizes code readability and simplicity. Created by Guido van Rossum and first released in 1991, Python has become one of the most popular languages in the world due to its clean syntax and versatile nature. It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.</p>
+      <a href="https://www.w3schools.com/python/">Learn more</a>
+      </div>
+      <div class="box Skills-box">
+        <h2><i class="fa-brands fa-linux"></i> Linux</h2>
+        <p>Linux is a free and open-source operating system based on Unix. It was created by Linus Torvalds in 1991 and has since grown into one of the most widely used operating systems in the world. Unlike proprietary systems like Windows or macOS, Linux is developed and maintained by a global community of developers.</p>
+        <a href="https://www.simplilearn.com/linux-programming-for-beginners-article">Learn more</a>
+      </div>
+      <div class="box Skills-box">
+        <h2><i class="fa-brands fa-js"></i> Javascript</h2>
+                <p>JavaScript is a high-level, interpreted programming language.Mainly used to create interactive and dynamic websites.Runs in the browser and is supported by all major web browsers.</p>
+                <a href="https://www.simplilearn.com/tutorials/javascript-tutorial">Learn more</a>
+            </div>
+              <div class="box Skills-box">
+                  <h2><i class="fa-brands fa-html5"></i> HTML CSS</h2>
+                  <p>HTML (HyperText Markup Language) and CSS (Cascading Style Sheets) are the core technologies used to build and design websites.Together, HTML and CSS form the foundation of every web page. HTML provides the content, and CSS brings that content to life with design and layout.</p>
+                  <a href="https://www.w3schools.com/html/default.asp">Learn more</a>
+              </div>
+              <br>
+             
+          </div>
+  
+    </div>
+</section>
+ <section >
+      <h2>My Certificates</h2> 
+         <div class="box"> 
+           <div class="grid-item">
+            <img src="Screenshot 2026-03-28 223728.png" alt="Achievement 1">
+            <p>IBM: Career Management Essentials </p>
+           </div>
+          <div class="grid-item">
+           <img src="Anu1.jpg.jpeg" alt="Achievement 2">
+           <p>IBM: JavaScript</p>
+          </div>   
+          <div class="grid-item">
+            <img src="Screenshot 2026-02-08 012344.png" alt="Achievement 4">
+            <p>Python 1 </p>
+          </div> 
+          <div class="grid-item">
+            <img src="Screenshot 2026-04-01 225526.png" alt="Achievement 5">
+            <p>Python 2 </p>
+          </div>
+          <div class="grid-item">
+            <img src="Screenshot 2026-03-28 233509.png" alt="Achievement 6">
+            <p>Dataathon</p>
+          </div>
+         </div> 
+    </section>
+
+
+<footer>
+  <p>📞 Contact: 8793199677</p>
+  <p>📧 Email: <a href="mailto:aniruddhjirange07@gmail.com">aniruddhjirange07@gmail.com</a></p>
+</footer>
+
+<script>
+  function toggleInfo() {
+    var info = document.getElementById("moreInfo");
+    info.style.display = info.style.display === "block" ? "none" : "block";
+  }
+
+  function openProject() {
+    window.open("http://thunderous-manatee-bdfbfd.netlify.app/", "_blank");
+  }
+
+  const sections = document.querySelectorAll("section");
+
+  window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+      const top = sec.getBoundingClientRect().top;
+      if (top < window.innerHeight - 100) {
+        sec.classList.add("show");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
